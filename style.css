@@ -1,0 +1,7 @@
+ #square {
+      width: 150px;
+      height: 150px;
+      background: rgb(255, 63, 175);
+      margin: 10px;
+      display: block;
+ }
